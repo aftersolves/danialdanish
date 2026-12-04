@@ -1,0 +1,55 @@
+---
+import Layout from '@/layouts/Layout.astro'
+import SelectService from '@/components/home/select-service/select-service.astro'
+import { SITE_TITLE, SITE_DESCRIPTION } from '@/consts'
+---
+<Layout title={SITE_TITLE} description={SITE_DESCRIPTION}>
+  <section class='border-b px-5 py-20 sm:px-8 lg:py-28'>
+    <div class='mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1.1fr_.9fr]'>
+      <div class='space-y-7'>
+        <p class='text-accent text-sm font-semibold tracking-widest uppercase'>Founder · Aftersolves</p>
+        <h1 class='text-5xl font-semibold tracking-tight sm:text-6xl lg:text-7xl'>Danial<br />Danish<span class='text-accent'>.</span></h1>
+        <p class='text-muted-foreground max-w-xl text-xl leading-relaxed font-medium sm:text-2xl'>Building technology around the way your business works.</p>
+        <p class='max-w-xl text-base leading-8'>I lead technology and AI at Aftersolves. Together with our team, I turn complex challenges into thoughtful software, useful automation, and digital products built to last.</p>
+        <div class='flex flex-wrap gap-3 pt-2'>
+          <a class='bg-primary text-primary-foreground inline-flex min-h-12 items-center rounded-full px-6 font-medium hover:opacity-80' href='#about'>Meet Danial</a>
+          <a class='inline-flex min-h-12 items-center rounded-full border px-6 font-medium hover:bg-muted' href='https://www.aftersolves.com/about/leaderships/danial-danish' target='_blank' rel='noreferrer'>Leadership profile</a>
+        </div>
+        <p class='text-muted-foreground text-sm'>Based in Kedah, Malaysia · Working with teams worldwide</p>
+      </div>
+      <div class='relative mx-auto w-full max-w-md lg:max-w-none'>
+        <div class='bg-accent/10 absolute -inset-5 rounded-[2.5rem] blur-2xl'></div>
+        <img src='https://cdn.aftersolves.com/daniadanish.JPG' alt='Danial Danish, founder of Aftersolves' class='relative aspect-[4/5] w-full rounded-[2rem] object-cover shadow-2xl' fetchpriority='high' />
+        <div class='bg-background/90 absolute right-4 bottom-4 rounded-2xl border px-5 py-4 shadow-lg backdrop-blur'><p class='text-sm font-semibold'>Founder, Aftersolves</p><p class='text-muted-foreground text-xs'>Technology · AI · Digital products</p></div>
+      </div>
+    </div>
+  </section>
+  <section id='about' class='border-b px-5 py-20 sm:px-8 lg:py-28'>
+    <div class='mx-auto grid max-w-7xl gap-12 lg:grid-cols-[.7fr_1.3fr]'>
+      <div><p class='text-accent mb-4 text-sm font-semibold tracking-widest uppercase'>About Danial</p><h2 class='text-3xl font-semibold tracking-tight sm:text-4xl'>Technology should move business forward.</h2></div>
+      <div class='text-muted-foreground space-y-5 text-base leading-8'>
+        <p>Danial Danish founded Aftersolves to help organizations turn ambitious ideas and everyday challenges into useful digital products. He leads the company’s technology and AI direction across custom software, SaaS platforms, business systems, and automation.</p>
+        <p>His work begins with understanding how people actually work. He brings product thinking and engineering together to create reliable solutions, from websites and applications to connected systems and practical AI workflows.</p>
+        <p>At Aftersolves, Danial and the team collaborate with clients from discovery through launch and ongoing improvement, keeping communication direct and the focus on real business needs.</p>
+        <a class='text-foreground inline-block font-semibold underline decoration-accent underline-offset-4' href='https://www.aftersolves.com/about/leaderships/danial-danish' target='_blank' rel='noreferrer'>Read the full leadership profile</a>
+      </div>
+    </div>
+  </section>
+  <section id='work' class='border-b px-5 py-20 sm:px-8 lg:py-28'>
+    <div class='mx-auto max-w-7xl space-y-10'>
+      <div><p class='text-accent mb-4 text-sm font-semibold tracking-widest uppercase'>What we build</p><h2 class='text-3xl font-semibold tracking-tight sm:text-4xl'>From idea to dependable product.</h2></div>
+      <div class='grid gap-4 sm:grid-cols-2 lg:grid-cols-3'>
+        <article class='rounded-3xl border p-7'><h3 class='text-xl font-semibold'>Custom software</h3><p class='text-muted-foreground mt-4 leading-7'>Websites, applications, SaaS platforms, and business systems shaped to real operational needs.</p></article>
+        <article class='rounded-3xl border p-7'><h3 class='text-xl font-semibold'>AI & automation</h3><p class='text-muted-foreground mt-4 leading-7'>Practical AI integrations and connected workflows that help teams work more efficiently.</p></article>
+        <article class='rounded-3xl border p-7'><h3 class='text-xl font-semibold'>Long-term partnership</h3><p class='text-muted-foreground mt-4 leading-7'>A direct working relationship from discovery and planning through launch and continued support.</p></article>
+      </div>
+    </div>
+  </section>
+  <section id='contact' class='px-5 py-20 sm:px-8 lg:py-28'>
+    <div class='mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 md:flex-row md:items-end'>
+      <div class='max-w-2xl'><p class='text-accent mb-4 text-sm font-semibold tracking-widest uppercase'>Aftersolves</p><h2 class='text-3xl font-semibold tracking-tight sm:text-4xl'>Have something worth building?</h2><p class='text-muted-foreground mt-5 text-base leading-8'>Tell us about the challenge. We’ll help shape a useful path from the first conversation to a product that works in the real world.</p></div>
+      <a class='bg-primary text-primary-foreground inline-flex min-h-12 shrink-0 items-center rounded-full px-6 font-medium hover:opacity-80' href='https://www.aftersolves.com/' target='_blank' rel='noreferrer'>Explore Aftersolves</a>
+    </div>
+  </section>
+  <SelectService />
+</Layout>

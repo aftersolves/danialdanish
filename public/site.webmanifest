@@ -1,0 +1,11 @@
+{
+  "name": "Danial Danish | Aftersolves",
+  "short_name": "Danial Danish",
+  "description": "Danial Danish, founder of Aftersolves, building thoughtful software and practical AI solutions.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#ff5b0a",
+  "icons": [{ "src": "/favicon/danial.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

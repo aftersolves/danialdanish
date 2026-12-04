@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danialdanish.aftersolves.com/sitemap-index.xml

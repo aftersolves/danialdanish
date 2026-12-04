@@ -1,0 +1,22 @@
+---
+import ServiceStepCard from '@/components/home/select-service/service-step-card'
+---
+<section id='select-service' class='border-b py-12 sm:py-20 lg:py-24'>
+  <div class='mx-auto max-w-7xl space-y-8 px-5 sm:px-8'>
+    <div class='space-y-3'>
+      <p class='text-accent text-sm font-semibold tracking-widest uppercase'>Start a conversation</p>
+      <h2 class='text-3xl font-semibold tracking-tight sm:text-4xl'>Choose a time to talk.</h2>
+      <p class='text-muted-foreground max-w-2xl text-base leading-7'>Share your preferred time for a short introduction. We’ll confirm availability by email.</p>
+    </div>
+    <div class='grid items-start gap-8 lg:grid-cols-2'>
+      <div class='overflow-hidden rounded-[28px]'>
+        <div class='relative h-100 overflow-hidden rounded-[28px] sm:h-125 lg:h-145'>
+          <img src='/images/danial-danish.jpg' alt='Danial Danish, founder of Aftersolves' loading='lazy' class='h-full w-full object-cover object-top' />
+          <div class='bg-card text-foreground absolute bottom-0 left-1/2 -translate-x-1/2 rounded-t-xl px-5 py-2 text-sm font-medium whitespace-nowrap shadow-sm'>Founder · Aftersolves</div>
+        </div>
+        <div class='space-y-3 px-4 py-5 text-center'><p class='text-xl font-semibold'>Danial Danish <span class='text-muted-foreground font-normal'>· Technology & AI</span></p><a class='text-muted-foreground text-base underline decoration-accent underline-offset-4 hover:text-foreground' href='https://www.aftersolves.com/about/leaderships/danial-danish' target='_blank' rel='noreferrer'>Read my leadership profile</a></div>
+      </div>
+      <ServiceStepCard client:visible />
+    </div>
+  </div>
+</section>
