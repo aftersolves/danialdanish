@@ -21,4 +21,7 @@ Astro writes the production site to `dist/`.
 
 ## Deployment
 
-The production site is hosted on Cloudflare Pages. Its public domains are [danialdanish.aftersolves.com](https://danialdanish.aftersolves.com) and [danialdanish.ddnet.my](https://danialdanish.ddnet.my).
+The production site is hosted on Cloudflare Pages. Commits to `main` trigger production deployments.
+
+- [danialdanish.aftersolves.com](https://danialdanish.aftersolves.com)
+- [danialdanish.ddnet.my](https://danialdanish.ddnet.my)
