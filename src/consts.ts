@@ -1,9 +1,10 @@
 // Public identity used consistently by page metadata and structured data.
 export const SITE_URL = 'https://danialdanish.aftersolves.com/'
-export const PROFILE_URL = 'https://www.aftersolves.com/about/leaderships/danial-danish'
+export const PROFILE_URL = 'https://www.aftersolves.com/about/leaderships/danial-danish/'
+export const LINKEDIN_PROFILE_URL = 'https://www.linkedin.com/in/danialddanish'
 export const ORGANIZATION_URL = 'https://www.aftersolves.com/'
-export const SITE_TITLE = 'Danial Danish | Founder of Aftersolves'
-export const SITE_DESCRIPTION = 'Meet Danial Danish, founder of Aftersolves. He leads technology and AI initiatives, building custom software, SaaS platforms, business systems, and practical automation.'
+export const SITE_TITLE = 'Danial Danish | Aftersolves Founder & Software Developer'
+export const SITE_DESCRIPTION = 'Danial Danish is a Malaysian software developer and founder of Aftersolves. He leads work on custom software, SaaS products and AI automation.'
 export const GITHUB_URL = ORGANIZATION_URL
 
 export const SITE_METADATA = {
