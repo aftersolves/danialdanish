@@ -1,5 +1,5 @@
 ---
-import { ORGANIZATION_URL, PROFILE_URL, SITE_METADATA, SITE_URL } from '@/consts'
+import { LINKEDIN_PROFILE_URL, ORGANIZATION_URL, PROFILE_URL, SITE_METADATA, SITE_URL } from '@/consts'
 
 interface Props {
   title?: string
@@ -25,15 +25,15 @@ const finalDescription = description || SITE_METADATA.description
 const finalImage = new URL(image || SITE_METADATA.openGraph.images[0].url, Astro.site ?? SITE_URL).toString()
 const finalImageAlt = SITE_METADATA.openGraph.images[0].alt
 const robots = `${noindex ? 'noindex' : 'index'}, ${nofollow ? 'nofollow' : 'follow'}, max-image-preview:large`
-const personId = `${SITE_URL}#person`
+const personId = `${PROFILE_URL}#person`
 const organizationId = `${ORGANIZATION_URL}#organization`
 const schemaData = schema ?? {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'Person', '@id': personId, name: 'Danial Danish', url: SITE_URL,
-      image: finalImage, jobTitle: 'Founder & Managing Director',
-      sameAs: [PROFILE_URL],
+      '@type': 'Person', '@id': personId, name: 'Danial Danish', url: PROFILE_URL,
+      description: SITE_METADATA.description, image: finalImage, jobTitle: 'Founder & Managing Director',
+      sameAs: [SITE_URL, LINKEDIN_PROFILE_URL],
       worksFor: { '@id': organizationId },
       knowsAbout: ['Custom software', 'SaaS platforms', 'Business systems', 'AI', 'Workflow automation']
     },
@@ -63,7 +63,7 @@ const serializedSchema = JSON.stringify(schemaData).replace(/</g, '\\u003c')
 <link rel='canonical' href={canonical} />
 <meta name='robots' content={robots} />
 <meta name='googlebot' content={robots} />
-<link rel='sitemap' type='application/xml' href='/sitemap.xml' />
+<link rel='sitemap' type='application/xml' href={new URL('sitemap.xml', SITE_URL).href} />
 <link rel='icon' type='image/svg+xml' href='/favicon/danial.svg' />
 <link rel='manifest' href='/site.webmanifest' />
 <meta name='theme-color' content='#ff5b0a' />
